@@ -1,0 +1,7 @@
+{
+  "name": "English Training test 1",
+  "description": "A comprehensive English learning application designed to take you from A2/B1 to B2/C1 levels using real-time AI conversation and contextual reading.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
